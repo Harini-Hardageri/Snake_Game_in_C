@@ -2,6 +2,8 @@
 
 A classic Snake Game developed using C programming with a console-based interface. Features include real-time snake movement, multiple food generation, dynamic score tracking, increasing movement speed, collision detection, pause/resume functionality, and restart options. The game includes a winning condition based on the target score and supports keyboard controls using arrow keys and WASD/U-D-L-R keys.
 
+<p>Movement Speed is the amount of time the program waits before moving the snake to its next position. It can also be called movement delay. The delay value decreases in milliseconds, but the actual movement speed of the snake increases.</p>
+
 # Key Features
 <ul>
    <li><b>Console-based gameplay</b>: Built using C with Windows console functions.</li>
